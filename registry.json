@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-08-24T00:00:00Z",
+  "plugins": [
+    {
+      "id": "theme.nord-frost",
+      "name": "Nord Frost",
+      "version": "1.0.0",
+      "author": "Smara Core",
+      "description": "Tema dingin artik berbasis palet Nord dengan aksen cyan es (#88C0D0).",
+      "category": "integration",
+      "icon": "❄",
+      "permissions": [],
+      "source": {
+        "type": "git",
+        "url": "https://github.com/smara-community/theme-nord-frost.git"
+      },
+      "tags": ["theme", "dark", "nord"]
+    },
+    {
+      "id": "theme.paper-light",
+      "name": "Paper Light",
+      "version": "1.0.0",
+      "author": "Smara Core",
+      "description": "Tema terang hangat (paper) untuk kerja siang hari.",
+      "category": "integration",
+      "icon": "☀",
+      "permissions": [],
+      "source": {
+        "type": "git",
+        "url": "https://github.com/smara-community/theme-paper-light.git"
+      },
+      "tags": ["theme", "light", "paper"]
+    },
+    {
+      "id": "smara.reverse-kit",
+      "name": "Reverse Engineering Toolkit",
+      "version": "1.2.0",
+      "author": "Smara Community",
+      "description": "Integrasi radare2, strings analyzer, Ghidra bridge, dan decompiler helper untuk inspeksi biner mendalam.",
+      "category": "security",
+      "icon": "◆",
+      "permissions": ["process:exec", "fs:read"],
+      "source": {
+        "type": "git",
+        "url": "https://github.com/smara-community/plugin-reverse-kit.git"
+      },
+      "tags": ["reversing", "security", "radare2"]
+    },
+    {
+      "id": "smara.cloud-k8s",
+      "name": "Cloud & Kubernetes DevOps",
+      "version": "1.0.4",
+      "author": "Smara Cloud Team",
+      "description": "Toolchain kubectl, helm, docker, dan resource topology dashboard untuk inspeksi cluster langsung.",
+      "category": "developer",
+      "icon": "◆",
+      "permissions": ["process:exec", "network:fetch"],
+      "source": {
+        "type": "git",
+        "url": "https://github.com/smara-community/plugin-cloud-k8s.git"
+      },
+      "tags": ["devops", "kubernetes", "docker"]
+    }
+  ]
+}
