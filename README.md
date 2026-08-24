@@ -3,6 +3,11 @@
 Registry statis katalog plugin **Smara Desktop** (`DevC-x0/plugins`). Aplikasi mengambil file ini via
 `raw.githubusercontent.com` (cache 24 jam, fallback bundled saat offline).
 
+**Ingin menerbitkan plugin?** → Baca [CONTRIBUTING.md](CONTRIBUTING.md) — mulai dari
+[templates/theme-starter](templates/theme-starter/) (tema, ~15 menit) atau
+[templates/sidebar-starter](templates/sidebar-starter/) (halaman sidebar + system prompt).
+CI memvalidasi setiap PR otomatis.
+
 ## Skema registry.json
 
 ```json

@@ -1,0 +1,16 @@
+{
+  "id": "theme.nama-plugin-anda",
+  "name": "Nama Plugin Anda",
+  "version": "1.0.0",
+  "author": "Username GitHub Anda",
+  "description": "Deskripsi singkat tema (1-2 kalimat, bahasa apapun).",
+  "category": "integration",
+  "icon": "🎨",
+  "permissions": [],
+  "contributions": {
+    "theme": {
+      "name": "Nama Tema di Dropdown",
+      "css": "theme.css"
+    }
+  }
+}

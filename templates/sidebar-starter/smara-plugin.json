@@ -1,0 +1,19 @@
+{
+  "id": "nama-plugin-anda",
+  "name": "Nama Plugin Anda",
+  "version": "1.0.0",
+  "author": "Username GitHub Anda",
+  "description": "Deskripsi singkat apa yang plugin ini tambahkan ke Smara.",
+  "category": "developer",
+  "icon": "🧩",
+  "permissions": ["fs:read"],
+  "contributions": {
+    "sidebar_page": {
+      "id": "nama-plugin-anda",
+      "title": "Nama Halaman Sidebar",
+      "icon": "🧩",
+      "group": "Workspace"
+    },
+    "system_prompt": "Instruksi tambahan untuk agent Smara saat plugin ini aktif (maks ~500 token)."
+  }
+}
