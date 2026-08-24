@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<style>
+  /* Halaman dirender di sandboxed iframe — script boleh, tapi tidak ada
+     akses ke DOM app / localStorage / cookie. Warna app di-hardcode di sini;
+     halaman plugin tidak mewarisi CSS app. */
+  body {
+    margin: 0; padding: 20px; font-family: ui-sans-serif, system-ui, sans-serif;
+    background: #0B0F19; color: #E2E8F0; font-size: 14px; line-height: 1.6;
+  }
+  h2 { margin: 0 0 8px; font-size: 16px; }
+  .card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08);
+          border-radius: 10px; padding: 14px; margin-bottom: 12px; }
+  button { background: #6366F1; color: white; border: none; padding: 8px 14px;
+           border-radius: 8px; cursor: pointer; font-size: 13px; }
+  button:hover { filter: brightness(1.1); }
+  #out { margin-top: 10px; color: #94A3B8; }
+</style>
+</head>
+<body>
+  <h2>Halo dari Plugin! 🧩</h2>
+  <div class="card">
+    Ini halaman kustom plugin (file <code>page.html</code>). Ganti dengan UI Anda sendiri.
+    Script di sini jalan dalam <b>sandbox</b>: tidak bisa mengakses aplikasi host.
+  </div>
+  <button id="demo">Klik saya</button>
+  <div id="out"></div>
+  <script>
+    document.getElementById('demo').addEventListener('click', () => {
+      document.getElementById('out').textContent = 'Script plugin berjalan normal ✓ (' + new Date().toLocaleTimeString() + ')';
+    });
+  </script>
+</body>
+</html>

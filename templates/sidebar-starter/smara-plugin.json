@@ -6,13 +6,16 @@
   "description": "Deskripsi singkat apa yang plugin ini tambahkan ke Smara.",
   "category": "developer",
   "icon": "🧩",
-  "permissions": ["fs:read"],
+  "permissions": [
+    "fs:read"
+  ],
   "contributions": {
     "sidebar_page": {
       "id": "nama-plugin-anda",
       "title": "Nama Halaman Sidebar",
       "icon": "🧩",
-      "group": "Workspace"
+      "group": "Workspace",
+      "html": "page.html"
     },
     "system_prompt": "Instruksi tambahan untuk agent Smara saat plugin ini aktif (maks ~500 token)."
   }
