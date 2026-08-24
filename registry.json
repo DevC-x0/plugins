@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-08-24T00:00:00Z",
+  "updated_at": "2026-08-25T00:00:00Z",
   "plugins": [
     {
       "id": "theme.nord-frost",
@@ -15,7 +15,11 @@
         "type": "git",
         "url": "https://github.com/smara-community/theme-nord-frost.git"
       },
-      "tags": ["theme", "dark", "nord"]
+      "tags": [
+        "theme",
+        "dark",
+        "nord"
+      ]
     },
     {
       "id": "theme.paper-light",
@@ -30,7 +34,11 @@
         "type": "git",
         "url": "https://github.com/smara-community/theme-paper-light.git"
       },
-      "tags": ["theme", "light", "paper"]
+      "tags": [
+        "theme",
+        "light",
+        "paper"
+      ]
     },
     {
       "id": "smara.reverse-kit",
@@ -40,12 +48,19 @@
       "description": "Integrasi radare2, strings analyzer, Ghidra bridge, dan decompiler helper untuk inspeksi biner mendalam.",
       "category": "security",
       "icon": "◆",
-      "permissions": ["process:exec", "fs:read"],
+      "permissions": [
+        "process:exec",
+        "fs:read"
+      ],
       "source": {
         "type": "git",
         "url": "https://github.com/smara-community/plugin-reverse-kit.git"
       },
-      "tags": ["reversing", "security", "radare2"]
+      "tags": [
+        "reversing",
+        "security",
+        "radare2"
+      ]
     },
     {
       "id": "smara.cloud-k8s",
@@ -55,12 +70,19 @@
       "description": "Toolchain kubectl, helm, docker, dan resource topology dashboard untuk inspeksi cluster langsung.",
       "category": "developer",
       "icon": "◆",
-      "permissions": ["process:exec", "network:fetch"],
+      "permissions": [
+        "process:exec",
+        "network:fetch"
+      ],
       "source": {
         "type": "git",
         "url": "https://github.com/smara-community/plugin-cloud-k8s.git"
       },
-      "tags": ["devops", "kubernetes", "docker"]
+      "tags": [
+        "devops",
+        "kubernetes",
+        "docker"
+      ]
     }
   ]
 }
