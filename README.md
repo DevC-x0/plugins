@@ -1,6 +1,6 @@
 # Smara Plugins Registry
 
-Registry statis katalog plugin **Smara Desktop**. Aplikasi mengambil file ini via
+Registry statis katalog plugin **Smara Desktop** (`DevC-x0/plugins`). Aplikasi mengambil file ini via
 `raw.githubusercontent.com` (cache 24 jam, fallback bundled saat offline).
 
 ## Skema registry.json
